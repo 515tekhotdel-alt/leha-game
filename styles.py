@@ -18,7 +18,19 @@ def apply_styles():
         background: #1a1a2e !important;
     }
 
-    /* === УВЕЛИЧИВАЕМ ТОЛЬКО ТЕКСТ НА КНОПКАХ === */
+    /* Кнопки - оформление */
+    div.stButton > button {
+        background-color: #FFE66D !important;
+        border: 4px solid #FF6B6B !important;
+        border-radius: 25px !important;
+        padding: 25px !important;
+        width: 100% !important;
+        margin: 10px 0 !important;
+        transition: all 0.3s !important;
+        cursor: pointer !important;
+    }
+
+    /* Текст на кнопках - ЧЁРНЫЙ И КРУПНЫЙ */
     div.stButton > button > div > p {
         font-size: 48px !important;
         font-weight: 900 !important;
@@ -29,27 +41,16 @@ def apply_styles():
         line-height: 1.4 !important;
     }
 
-    /* Оформление кнопок (размеры не меняем) */
-    div.stButton > button {
-        background: #FFE66D !important;
-        border: 4px solid #FF6B6B !important;
-        border-radius: 25px !important;
-        width: 100% !important;
-        margin: 10px 0 !important;
-        transition: all 0.3s !important;
-        cursor: pointer !important;
-        padding: 25px !important;
-    }
-
-    /* При наведении */
+    /* Кнопка при наведении */
     div.stButton > button:hover {
-        background: #FF6B6B !important;
+        background-color: #FF6B6B !important;
         transform: scale(1.05) !important;
         box-shadow: 0 0 50px rgba(255,200,0,0.5) !important;
     }
 
+    /* Текст на кнопке при наведении - БЕЛЫЙ */
     div.stButton > button:hover > div > p {
-        color: white !important;
+        color: #FFFFFF !important;
     }
 
     /* Заголовки */
@@ -92,7 +93,7 @@ def apply_styles():
         font-weight: 700 !important;
         padding: 20px !important;
         border-radius: 15px !important;
-        background: white !important;
+        background: #FFFFFF !important;
         color: #1a1a2e !important;
         border: 4px solid #FFE66D !important;
     }
@@ -102,7 +103,7 @@ def apply_styles():
         font-size: 30px !important;
         font-weight: 700 !important;
         background: #FF6B6B !important;
-        color: white !important;
+        color: #FFFFFF !important;
         border-radius: 15px !important;
         padding: 18px !important;
     }
@@ -110,7 +111,7 @@ def apply_styles():
     .stAlert p {
         font-size: 30px !important;
         font-weight: 700 !important;
-        color: white !important;
+        color: #FFFFFF !important;
     }
 
     /* Отступы */
